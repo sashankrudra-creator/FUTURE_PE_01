@@ -1,0 +1,147 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap');
+  .rda { font-family: 'Inter', sans-serif; background: #0D0D0D; color: #fff; }
+  .sec { padding: 52px 40px; border-bottom: 0.5px solid rgba(255,255,255,0.08); }
+  .sec-light { background: #F7F5F0; color: #0D0D0D; border-bottom: 0.5px solid rgba(0,0,0,0.08); }
+  .sec-accent { background: #C8FF00; color: #0D0D0D; border-bottom: none; }
+  .label { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; font-weight: 500; opacity: 0.4; margin-bottom: 18px; }
+  .label-dark { color: #0D0D0D; }
+  h1.hero-h { font-family: 'Syne', sans-serif; font-size: 58px; font-weight: 800; line-height: 1; margin-bottom: 20px; color: #fff; }
+  h1.hero-h span { color: #C8FF00; }
+  .hero-sub { font-size: 15px; line-height: 1.75; color: rgba(255,255,255,0.55); max-width: 420px; font-weight: 300; margin-bottom: 28px; }
+  .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 40px; }
+  .btn-a { background: #C8FF00; color: #0D0D0D; border: none; padding: 12px 24px; font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 500; cursor: pointer; letter-spacing: 0.3px; }
+  .btn-b { background: transparent; color: rgba(255,255,255,0.6); border: 0.5px solid rgba(255,255,255,0.25); padding: 12px 24px; font-family: 'Inter', sans-serif; font-size: 13px; cursor: pointer; }
+  .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; border-top: 0.5px solid rgba(255,255,255,0.1); padding-top: 28px; }
+  .stat { }
+  .stat-n { font-family: 'Syne', sans-serif; font-size: 34px; font-weight: 800; color: #C8FF00; line-height: 1; }
+  .stat-l { font-size: 11px; color: rgba(255,255,255,0.35); margin-top: 4px; letter-spacing: 0.5px; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  h2.sec-h { font-family: 'Syne', sans-serif; font-size: 38px; font-weight: 800; line-height: 1.05; margin-bottom: 18px; }
+  h2.sec-h-dark { color: #0D0D0D; }
+  h2.sec-h-light { color: #0D0D0D; }
+  .body-p { font-size: 14px; line-height: 1.8; font-weight: 300; opacity: 0.7; }
+  .body-p-dark { color: #0D0D0D; }
+  .benefits { display: flex; flex-direction: column; gap: 16px; margin-top: 4px; }
+  .benefit { display: flex; gap: 12px; align-items: flex-start; }
+  .b-icon { width: 32px; height: 32px; background: #C8FF00; display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: #0D0D0D; font-size: 15px; }
+  .b-text strong { display: block; font-size: 13px; font-weight: 500; color: #0D0D0D; margin-bottom: 2px; }
+  .b-text span { font-size: 12px; color: rgba(0,0,0,0.45); font-weight: 300; }
+  .intro-line { font-size: 14px; color: rgba(0,0,0,0.5); font-weight: 300; max-width: 400px; margin-bottom: 28px; line-height: 1.6; }
+  .styles-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .style-card { background: #0D0D0D; padding: 24px 22px; }
+  .style-num { font-family: 'Syne', sans-serif; font-size: 11px; color: rgba(255,255,255,0.2); letter-spacing: 2px; margin-bottom: 10px; }
+  .style-name { font-family: 'Syne', sans-serif; font-size: 26px; font-weight: 800; color: #fff; line-height: 1; margin-bottom: 10px; }
+  .style-desc { font-size: 12px; color: rgba(255,255,255,0.45); line-height: 1.75; font-weight: 300; margin-bottom: 14px; }
+  .age-tag { display: inline-block; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: #C8FF00; border: 0.5px solid rgba(200,255,0,0.3); padding: 3px 10px; }
+  .cta-inner { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; }
+  h2.cta-h { font-family: 'Syne', sans-serif; font-size: 42px; font-weight: 800; line-height: 1; color: #0D0D0D; margin-bottom: 14px; }
+  .cta-body { font-size: 14px; color: rgba(0,0,0,0.6); font-weight: 300; line-height: 1.75; max-width: 380px; }
+  .cta-right-col { display: flex; flex-direction: column; gap: 10px; align-items: center; min-width: 200px; }
+  .btn-dark { background: #0D0D0D; color: #C8FF00; border: none; padding: 14px 28px; font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 500; cursor: pointer; width: 100%; text-align: center; }
+  .reassure { font-size: 11px; color: rgba(0,0,0,0.4); text-align: center; line-height: 1.6; }
+  .footer-strip { background: #0D0D0D; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; }
+  .f-brand { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 800; color: #fff; letter-spacing: 0.5px; }
+  .f-tag { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 800; color: #C8FF00; }
+</style>
+
+<h2 class="sr-only" style="position:absolute;left:-9999px">Rhythm Dance Academy homepage copy — all five sections rendered visually</h2>
+
+<div class="rda">
+
+  <section class="sec">
+    <div class="label">Hero Section</div>
+    <h1 class="hero-h">This Is Where You<br>Become <span>Unstoppable.</span></h1>
+    <p class="hero-sub">Vijayawada's most electric dance academy is calling your name — and spots are filling fast. Stop watching others own the stage. It's your turn.</p>
+    <div class="cta-row">
+      <button class="btn-a">Claim Your Free Class</button>
+      <button class="btn-b">Watch Us Move</button>
+    </div>
+    <div class="stats-row">
+      <div class="stat"><div class="stat-n">600+</div><div class="stat-l">Dancers Trained</div></div>
+      <div class="stat"><div class="stat-n">10</div><div class="stat-l">Years on the Floor</div></div>
+      <div class="stat"><div class="stat-n">4</div><div class="stat-l">Styles. Zero Limits.</div></div>
+    </div>
+  </section>
+
+  <section class="sec sec-light">
+    <div class="label label-dark">About Section</div>
+    <div class="about-grid">
+      <div>
+        <h2 class="sec-h sec-h-dark">We Didn't Build a Dance Class. We Built a Culture.</h2>
+        <p class="body-p body-p-dark">Rhythm Dance Academy started with one studio, one city, and one obsession — making Vijayawada move. Over a decade later, we've trained hundreds of kids, teens, and young adults who walk in nervous and leave unstoppable. We don't run a hobby class. We run a space where real artists are made, real confidence is built, and the stage stops feeling scary. This is Vijayawada's dance home — and it was built for you.</p>
+      </div>
+      <div class="benefits">
+        <div class="benefit">
+          <div class="b-icon"><i class="ti ti-star" aria-hidden="true"></i></div>
+          <div class="b-text"><strong>Your instructor has performed it, not just taught it</strong><span>Real stage veterans lead every class</span></div>
+        </div>
+        <div class="benefit">
+          <div class="b-icon"><i class="ti ti-users" aria-hidden="true"></i></div>
+          <div class="b-text"><strong>No batch is a crowd</strong><span>Small groups mean you actually get better, faster</span></div>
+        </div>
+        <div class="benefit">
+          <div class="b-icon"><i class="ti ti-trophy" aria-hidden="true"></i></div>
+          <div class="b-text"><strong>You'll perform before the year ends</strong><span>Showcases, competitions, the works</span></div>
+        </div>
+        <div class="benefit">
+          <div class="b-icon"><i class="ti ti-heart" aria-hidden="true"></i></div>
+          <div class="b-text"><strong>Every age, every level, every style</strong><span>If you can walk in, you belong here</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-light" style="padding-top:0; border-top:0.5px solid rgba(0,0,0,0.06);">
+    <div class="label label-dark">Services Section</div>
+    <h2 class="sec-h sec-h-light">Four Styles. Pick Your Weapon.</h2>
+    <p class="intro-line">Whether you want to own a street corner or command a concert stage, we've got the style that fits your fire.</p>
+    <div class="styles-grid">
+      <div class="style-card">
+        <div class="style-num">01</div>
+        <div class="style-name">Hip Hop</div>
+        <p class="style-desc">This is the style that built culture — raw, rhythmic, and impossibly cool. You'll learn to hit beats so clean, every cypher will stop and stare.</p>
+        <span class="age-tag">Ages 6–25</span>
+      </div>
+      <div class="style-card">
+        <div class="style-num">02</div>
+        <div class="style-name">Contemporary</div>
+        <p class="style-desc">Forget steps. Contemporary is about saying something with your body that words never could. It's the style that makes audiences go completely silent — then erupt.</p>
+        <span class="age-tag">Ages 13–25</span>
+      </div>
+      <div class="style-card">
+        <div class="style-num">03</div>
+        <div class="style-name">Freestyle</div>
+        <p class="style-desc">No syllabus. No rulebook. Just you, the music, and whatever your body decides to do next. Freestyle is where dancers stop copying and start creating.</p>
+        <span class="age-tag">Ages 10–25</span>
+      </div>
+      <div class="style-card">
+        <div class="style-num">04</div>
+        <div class="style-name">Bharatanatyam</div>
+        <p class="style-desc">Ancient in roots, electric in energy. Bharatanatyam teaches precision, expression, and a connection to Indian art that stays with you for life.</p>
+        <span class="age-tag">Ages 6–17</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-accent">
+    <div class="label label-dark">CTA Section</div>
+    <div class="cta-inner">
+      <div>
+        <h2 class="cta-h">Your First Class Costs Nothing. Sitting It Out Does.</h2>
+        <p class="cta-body">Walk in, feel the energy, dance with the crew — zero commitment, zero pressure. One free class is all it takes to know this is exactly where you need to be. Spots for free trials go fast, so lock yours in now.</p>
+      </div>
+      <div class="cta-right-col">
+        <button class="btn-dark">Book My Free Class Now</button>
+        <p class="reassure">Vijayawada · No experience needed<br>All ages welcome · First class is free</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer-strip">
+    <span class="f-brand">Rhythm Dance Academy</span>
+    <span class="f-tag">Move Like It Matters.</span>
+  </div>
+
+</div>
