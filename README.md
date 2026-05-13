@@ -1,3 +1,4 @@
+
 # AI Website Copy Generator for Dance Schools
 
 ## Project Overview
